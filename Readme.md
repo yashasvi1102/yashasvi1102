@@ -10,7 +10,9 @@ Most recently I shipped GraphRAG features end to end on Neo4j as an AI Full-Stac
 
 ### What I'm building
 
-**PriorAuthPilot** · *in progress*
+**[PriorAuthPilot](https://github.com/nancytaswala23/priorauth-pilot)** · *in progress, team project*
+An agentic prior-authorization assistant. A LangGraph workflow checks patient records against Medicare coverage policy using deterministic, testable rules instead of LLM judgment, so every decision can be audited. Three MCP servers wrap claims data, policy retrieval, and submission tracking.
+`LangGraph` `MCP` `RAG` `Python`
 An agentic prior-authorization assistant. A LangGraph workflow checks patient records against Medicare coverage policy using deterministic, testable rules instead of LLM judgment, so every decision can be audited. Three MCP servers wrap claims data, policy retrieval, and submission tracking.
 `LangGraph` `MCP` `RAG` `Python`
 <!-- TODO: link the repo here once it is public -->
